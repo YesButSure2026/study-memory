@@ -80,7 +80,7 @@
           <button class="primary-btn" id="deckStudyBtn">Учить карточки</button>
           <button class="secondary-btn" id="deckQuizBtn">Пройти тест</button>
         </div>
-        <div class="section-heading"><h2>Карточки набора</h2><button class="text-btn" id="addCardBtn">＋ Добавить</button></div>
+        <div class="section-heading"><h2>Темы набора</h2><button class="text-btn" id="addTopicBtn">＋ Создать тему</button></div><div id="topicList" class="card-list"></div><div class="section-heading"><h2>Карточки набора</h2><button class="text-btn" id="addCardBtn">＋ Добавить</button></div>
         <div id="cardList" class="card-list"></div>
         <div class="section-heading"><div><div class="eyebrow">НОВЫЙ ФОРМАТ</div><h2>Интерактивные изображения</h2></div><button class="text-btn" id="addInteractiveBtn">＋ Создать</button></div>
         <p class="subtle">Отмечай структуры точками или свободными контурами и изучай их отдельно от обычных карточек.</p>
@@ -198,6 +198,7 @@
       <label>Ответ<textarea id="cardAnswer" rows="4" required maxlength="3000" placeholder="Напиши правильный ответ…"></textarea></label>
       <label>Изображение <input id="cardImage" type="file" accept="image/*"></label>
       <div id="imagePreviewWrap" class="image-preview-wrap hidden"><img id="imagePreview" alt="Предпросмотр"><button type="button" class="text-btn" id="removeImageBtn">Убрать изображение</button></div>
+      <label>Тема <select id="cardTopic"><option value="">Без темы</option></select></label>
       <label>Теги <input id="cardTags" maxlength="160" placeholder="митохондрии, органоиды"></label>
       <div class="modal-actions"><button type="button" class="secondary-btn" data-close="cardDialog">Отмена</button><button class="primary-btn" type="submit">Сохранить</button></div>
     </form>
